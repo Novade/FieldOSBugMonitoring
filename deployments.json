@@ -1,6 +1,15 @@
 {
   "runs": [
     {
+      "id": 46252,
+      "pipeline": "NovadeLiteBackendServices/ReportExportService Staging",
+      "result": "succeeded",
+      "finishTime": "2026-11-30T01:43:37.7116145Z",
+      "buildNumber": "20261130.1",
+      "branch": "feature/pdf-measurement-output",
+      "commit": "fa9bd231"
+    },
+    {
       "id": 46222,
       "pipeline": "NovadeLiteBackendServices/ReportExportService Production",
       "result": "succeeded",
