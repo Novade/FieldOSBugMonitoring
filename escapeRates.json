@@ -65,12 +65,12 @@
     "testFrom": "2026-11-05",
     "testTo": "2026-11-17",
     "prodFrom": "2026-11-17",
-    "prodTo": "2026-11-30",
-    "prodCount": 3,
-    "testCount": 4,
-    "total": 7,
-    "rate": 42.9,
-    "computedAt": "2026-11-18T08:45:12.701Z",
+    "prodTo": "2026-12-01",
+    "prodCount": 19,
+    "testCount": 2,
+    "total": 21,
+    "rate": 90.5,
+    "computedAt": "2026-12-02T06:54:11.598Z",
     "createdBy": "Paul Emill Macalaguim",
     "updatedBy": "Paul Emill Macalaguim"
   }
