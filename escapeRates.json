@@ -10,7 +10,7 @@
     "testCount": 11,
     "total": 28,
     "rate": 60.7,
-    "computedAt": "2026-12-02T06:55:26.693Z",
+    "computedAt": "2026-12-02T09:02:32.372Z",
     "createdBy": "Paul Emill Macalaguim",
     "updatedBy": "Paul Emill Macalaguim"
   },
@@ -25,7 +25,7 @@
     "testCount": 6,
     "total": 41,
     "rate": 85.4,
-    "computedAt": "2026-12-02T06:55:26.689Z",
+    "computedAt": "2026-12-02T09:02:32.396Z",
     "createdBy": "Paul Emill Macalaguim",
     "updatedBy": "Paul Emill Macalaguim"
   },
@@ -40,7 +40,7 @@
     "testCount": 14,
     "total": 37,
     "rate": 62.2,
-    "computedAt": "2026-12-02T06:55:26.731Z",
+    "computedAt": "2026-12-02T09:02:32.355Z",
     "createdBy": "Paul Emill Macalaguim",
     "updatedBy": "Paul Emill Macalaguim"
   },
@@ -55,7 +55,7 @@
     "testCount": 6,
     "total": 20,
     "rate": 70,
-    "computedAt": "2026-12-02T06:55:26.890Z",
+    "computedAt": "2026-12-02T09:02:32.576Z",
     "createdBy": "Paul Emill Macalaguim",
     "updatedBy": "Paul Emill Macalaguim"
   },
@@ -70,7 +70,7 @@
     "testCount": 2,
     "total": 21,
     "rate": 90.5,
-    "computedAt": "2026-12-02T06:55:26.893Z",
+    "computedAt": "2026-12-02T09:02:32.586Z",
     "createdBy": "Paul Emill Macalaguim",
     "updatedBy": "Paul Emill Macalaguim"
   },
@@ -81,11 +81,11 @@
     "testTo": "2026-12-02",
     "prodFrom": "2026-12-02",
     "prodTo": "2026-12-14",
-    "prodCount": 0,
+    "prodCount": 1,
     "testCount": 4,
-    "total": 4,
-    "rate": 0,
-    "computedAt": "2026-12-02T06:55:26.902Z",
+    "total": 5,
+    "rate": 20,
+    "computedAt": "2026-12-02T09:02:32.596Z",
     "createdBy": "Paul Emill Macalaguim",
     "updatedBy": "Paul Emill Macalaguim"
   }
