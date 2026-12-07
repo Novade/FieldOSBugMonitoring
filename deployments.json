@@ -1,6 +1,24 @@
 {
   "runs": [
     {
+      "id": 47399,
+      "pipeline": "NovadeLiteBackendServices/ReportExportService Staging",
+      "result": "succeeded",
+      "finishTime": "2026-12-07T08:59:01.9126766Z",
+      "buildNumber": "20261207.1",
+      "branch": "feature/pdf-measurement-output",
+      "commit": "ae67c44b"
+    },
+    {
+      "id": 47264,
+      "pipeline": "NovadeLite Web/Deploy to Staging",
+      "result": "succeeded",
+      "finishTime": "2026-12-07T06:53:53.7035004Z",
+      "buildNumber": "20261207.1",
+      "branch": "release/2.82.x",
+      "commit": "9942933f"
+    },
+    {
       "id": 47245,
       "pipeline": "NovadeLiteBackend/Deploy to Production",
       "result": "succeeded",
