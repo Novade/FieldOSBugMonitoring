@@ -1,6 +1,15 @@
 {
   "runs": [
     {
+      "id": 47408,
+      "pipeline": "NovadeLiteBackend/Deploy to Staging",
+      "result": "succeeded",
+      "finishTime": "2026-12-07T09:43:24.8327703Z",
+      "buildNumber": "20261207.1",
+      "branch": "release/1.82.x",
+      "commit": "f0becf0c"
+    },
+    {
       "id": 47399,
       "pipeline": "NovadeLiteBackendServices/ReportExportService Staging",
       "result": "succeeded",
