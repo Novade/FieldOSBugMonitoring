@@ -1,6 +1,69 @@
 {
   "runs": [
     {
+      "id": 47961,
+      "pipeline": "NovadeLite Mobile/Android Production",
+      "result": "succeeded",
+      "finishTime": "2026-12-16T07:42:12.7709029Z",
+      "buildNumber": "20261216.1",
+      "branch": "release/2.82.x",
+      "commit": "d9e00c5c"
+    },
+    {
+      "id": 47963,
+      "pipeline": "NovadeLite Mobile/iOS Production",
+      "result": "succeeded",
+      "finishTime": "2026-12-16T07:38:19.1294217Z",
+      "buildNumber": "20261216.3",
+      "branch": "release/2.82.x",
+      "commit": "d9e00c5c"
+    },
+    {
+      "id": 47962,
+      "pipeline": "NovadeLite Mobile/iOS Production",
+      "result": "canceled",
+      "finishTime": "2026-12-16T07:17:45.762386Z",
+      "buildNumber": "20261216.2",
+      "branch": "release/2.82.x",
+      "commit": "d9e00c5c"
+    },
+    {
+      "id": 47956,
+      "pipeline": "NovadeLite Web/Deploy to Production",
+      "result": "succeeded",
+      "finishTime": "2026-12-16T07:15:29.788246Z",
+      "buildNumber": "20261216.1",
+      "branch": "release/2.82.x",
+      "commit": "d9e00c5c"
+    },
+    {
+      "id": 47960,
+      "pipeline": "NovadeLite Mobile/iOS Production",
+      "result": "failed",
+      "finishTime": "2026-12-16T06:59:15.5987706Z",
+      "buildNumber": "20261216.1",
+      "branch": "release/2.82.x",
+      "commit": "d9e00c5c"
+    },
+    {
+      "id": 47955,
+      "pipeline": "NovadeLiteBackend/Deploy to Production",
+      "result": "succeeded",
+      "finishTime": "2026-12-16T06:57:58.5083994Z",
+      "buildNumber": "20261216.1",
+      "branch": "release/1.82.x",
+      "commit": "4d8699ea"
+    },
+    {
+      "id": 47957,
+      "pipeline": "NovadeLiteBackendServices/ReportExportService Production",
+      "result": "succeeded",
+      "finishTime": "2026-12-16T06:56:32.1844973Z",
+      "buildNumber": "20261216.1",
+      "branch": "refs/tags/4.2.0",
+      "commit": "b2ee8230"
+    },
+    {
       "id": 47933,
       "pipeline": "NovadeLite Web/Deploy to Staging",
       "result": "succeeded",
