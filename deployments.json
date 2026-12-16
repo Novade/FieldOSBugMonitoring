@@ -1,6 +1,24 @@
 {
   "runs": [
     {
+      "id": 47923,
+      "pipeline": "NovadeLiteBackend/Deploy to Staging",
+      "result": "succeeded",
+      "finishTime": "2026-12-16T03:04:15.5676215Z",
+      "buildNumber": "20261216.2",
+      "branch": "release/1.82.x",
+      "commit": "2b3c1752"
+    },
+    {
+      "id": 47908,
+      "pipeline": "NovadeLite Mobile/Android Staging",
+      "result": "succeeded",
+      "finishTime": "2026-12-16T02:55:24.8772598Z",
+      "buildNumber": "20261216.1",
+      "branch": "release/2.82.x",
+      "commit": "1ab86a9c"
+    },
+    {
       "id": 47907,
       "pipeline": "NovadeLite Mobile/iOS Staging",
       "result": "succeeded",
