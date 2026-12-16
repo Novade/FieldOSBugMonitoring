@@ -88,5 +88,20 @@
     "computedAt": "2026-12-02T09:02:32.596Z",
     "createdBy": "Paul Emill Macalaguim",
     "updatedBy": "Paul Emill Macalaguim"
+  },
+  {
+    "id": "a0c6d7e8-8bff-4425-b980-2d4c2ab620ce",
+    "version": "v2.82.0",
+    "testFrom": "2026-12-04",
+    "testTo": "2026-12-16",
+    "prodFrom": "2026-12-16",
+    "prodTo": "2027-01-04",
+    "prodCount": 1,
+    "testCount": 2,
+    "total": 3,
+    "rate": 33.3,
+    "computedAt": "2026-12-16T06:17:01.925Z",
+    "createdBy": "Paul Emill Macalaguim",
+    "updatedBy": "Paul Emill Macalaguim"
   }
 ]
