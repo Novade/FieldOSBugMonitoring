@@ -1,6 +1,15 @@
 {
   "runs": [
     {
+      "id": 48026,
+      "pipeline": "NovadeLiteBackend/Deploy to Staging",
+      "result": "succeeded",
+      "finishTime": "2026-12-17T07:27:24.871204Z",
+      "buildNumber": "20261217.1",
+      "branch": "release/1.82.x",
+      "commit": "27d25af0"
+    },
+    {
       "id": 47994,
       "pipeline": "NovadeLiteBackend/Deploy to Production",
       "result": "succeeded",
